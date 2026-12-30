@@ -8,6 +8,7 @@ function App() {
       <h1 className="text-center text-4xl font-bold">React + Vite + Tailwind CSS</h1>
       <p className="text-center text-slate-600">이진선이 만든 웹입니다.</p>
       <p className="text-center text-slate-600">배화여자대학교 컴퓨터공학과</p>
+       <p className="text-center text-slate-600">좋아요 최고 - 금란</p>
       <button
         type="button"
         onClick={() => setCount((c) => c + 1)}
